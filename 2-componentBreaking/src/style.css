@@ -1,0 +1,16 @@
+*{
+    margin: 0px;
+    padding:0px;
+    box-sizing: border-box;
+}
+h1{
+    color:red;
+}
+label{
+    color:blue;
+}
+
+/* use normal css in this way to apply property to apply globally in the all component  */
+/* you want to apply the css differently use the moduel css  */
+
+/* Use (BEM) block  */
